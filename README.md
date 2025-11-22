@@ -28,7 +28,7 @@ A Streamlit-based web application for analyzing Bitcoin (BTC-USD) price data. Th
 
 2. Install the required dependencies:
    ```bash
-   pip install streamlit pandas plotly yfinance
+   pip install -r requirements.txt
    ```
 
 ## Usage
